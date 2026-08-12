@@ -1,5 +1,5 @@
 { ... }: {
-   blink-pairs = {
-      enable = ture;
+   plugins.blink-pairs = {
+      enable = true;
    };
 }
