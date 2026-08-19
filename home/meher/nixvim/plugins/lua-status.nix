@@ -1,5 +1,5 @@
 { ... }: {
-   plugins.lua-status = {
+   plugins.lsp-status = {
       enable = true;
    };
 }
