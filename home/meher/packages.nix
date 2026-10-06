@@ -54,9 +54,10 @@
 
        # Minimal LaTeX: template packages + tables (tools: array/tabularx/longtable, multirow)
        # + code (listings/minted) + latexmk. graphicx/fontenc/indentfirst come from scheme-small.
-       pkgs.texliveSmall.withPackages (ps: with ps; [
+       # NOTE: whole application needs parens — bare `f (x)` splits into two list elements in Nix.
+       (pkgs.texliveSmall.withPackages (ps: with ps; [
          geometry graphics float fancyhdr setspace hyperref listings xcolor
          titlesec booktabs lm tools multirow minted latexmk cm-super
-       ])
+       ]))
     ];
   }
