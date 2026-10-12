@@ -52,9 +52,7 @@
 
    nix-cursors.url = "github:LilleAila/nix-cursors";
 
-    hermes-agent.url = "github:NousResearch/hermes-agent";
-
-     superpowers = { url = "github:obra/superpowers"; flake = false; };
+    superpowers = { url = "github:obra/superpowers"; flake = false; };
      ponytail = { url = "github:DietrichGebert/ponytail"; flake = false; };
      impeccable = { url = "github:pbakaus/impeccable"; flake = false; };
      linkedin-agent = { url = "github:Jakeschincariol/linkedin-agent-skill"; flake = false; };
@@ -77,7 +75,6 @@
         # antigravity-nix,
        stylix,
        nix-cursors,
-       hermes-agent,
     ...
   }@inputs:
     let

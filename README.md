@@ -76,7 +76,7 @@ sudo nixos-rebuild switch --flake ~/nixconfig#jinnnn
 - `nixpkgs` - NixOS unstable
 - `nixpkgs-stable` - Stable fallback
 - `home-manager` - nix-community home-manager
-- `niri`, `nixvim`, `zen-browser`, `firefox-addons`, `opencode`, `antigravity-nix`, `agenix`, `stylix`, `nix-cursors`, `hermes-agent`
+- `niri`, `nixvim`, `zen-browser`, `firefox-addons`, `opencode`, `antigravity-nix`, `agenix`, `stylix`, `nix-cursors`
 - Flake-less inputs: `superpowers`, `ponytail`, `impeccable`, `linkedin-agent`, `qpdf-pdf-ops`
 
 ## Notes

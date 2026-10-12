@@ -3,7 +3,6 @@ imports = [
     inputs.nixvim.homeModules.nixvim  # Temporarily disabled due to keymaps format issue
     inputs.agenix.homeManagerModules.default
     inputs.zen-browser.homeModules.beta
-    inputs.hermes-agent.homeManagerModules.default
 
     ./android.nix
     ./kotlin.nix
