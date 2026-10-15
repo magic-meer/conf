@@ -32,6 +32,7 @@
       # qmlls
       pkgs.keepassxc
       pkgs.btop
+      pkgs.obs-studio
 
       #Developers thigss
       pkgs.python3 pkgs.jdk25 pkgs.kotlin
