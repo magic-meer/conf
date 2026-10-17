@@ -91,8 +91,12 @@
     # Git UI (fugit2) — full git GUI in a popup
     (nmap "<leader>git" "<cmd>Fugit2<CR>" "Git (fugit2)")
 
-    # Color picker / highlighter (ccc)
-    (nmap "<leader>cp" "<cmd>lua require('ccc').picker()<CR>" "Color picker")
+    # Color picker / highlighter (ccc).
+    # `require('ccc').picker()` is the pre-1.0 API: in current ccc.nvim `picker`
+    # is the color-format namespace (ccc.picker.hex, ccc.picker.css_rgb, ...),
+    # so calling it raises "attempt to call field 'picker' (a table value)".
+    # `:CccPick` (ccc.core:pick()) is the picker UI now.
+    (nmap "<leader>cp" "<cmd>CccPick<CR>" "Color picker")
     ];
 
     extraConfigLua = ''
