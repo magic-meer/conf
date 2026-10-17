@@ -5,10 +5,6 @@
     # Hotkey overlay
     "Mod+Shift+Slash".action.show-hotkey-overlay = [];
 
-    # Launcher — built-in quickshell launcher
-    "Mod+D" = { action.spawn = ["/etc/profiles/per-user/meher/bin/quickshell" "-c" "shell" "ipc" "call" "toggleLauncher" "toggleLauncher"]; repeat = false; };
-    "Mod+Space" = { action.spawn = ["/etc/profiles/per-user/meher/bin/quickshell" "-c" "shell" "ipc" "call" "toggleLauncher" "toggleLauncher"]; repeat = false; };
-
     # Terminal / browser / file manager (from env vars, with defaults)
     "Mod+T".action.spawn-sh = "\${TERMINAL:-foot}";
     "Mod+B".action.spawn-sh = "\${BROWSER:-zen}";
@@ -74,10 +70,6 @@
     "Mod+J".action.focus-workspace-down = [];
     "Mod+K".action.focus-workspace-up = [];
     "Mod+U".action.focus-workspace-down = [];
-    "Mod+I" = {
-      action.spawn = ["/etc/profiles/per-user/meher/bin/quickshell" "-c" "shell" "ipc" "call" "toggleSettings" "toggleSettings"];
-      repeat = false;
-    };
     "Mod+Ctrl+Page_Down".action.move-column-to-workspace-down = [];
     "Mod+Ctrl+Page_Up".action.move-column-to-workspace-up = [];
     "Mod+Ctrl+J".action.move-column-to-workspace-down = [];
