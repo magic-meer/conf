@@ -29,7 +29,7 @@
       pkgs.pavucontrol
       pkgs.nixd
       pkgs.starship
-      # qmlls
+      pkgs.qt6Packages.qtdeclarative # qmlls for Zed QML extension
       pkgs.keepassxc
       pkgs.btop
       pkgs.obs-studio
