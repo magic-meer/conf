@@ -51,6 +51,10 @@
             name = "GitHub";
             url = "https://github.com";
           }
+          {
+            name = "Dashboard Icons";
+            url = "https://dashboardicons.com";
+          }
         ];
       }
       {

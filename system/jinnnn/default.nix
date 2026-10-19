@@ -27,6 +27,8 @@
   config = {
     services.opencode.port = opencode-port;
 
+    services.upower.enable = true;
+
     system.stateVersion = "26.05"; ## leave this alone
 
     #secrets

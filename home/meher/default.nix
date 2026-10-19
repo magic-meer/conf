@@ -22,7 +22,7 @@ imports = [
     ./waybar
     ./swaync
     ./tlauncher
-    ./quickshell
+    # ./quickshell  # standalone project now — symlink ~/.config/quickshell/shell is managed manually
     ./stylix.nix
     ./ghostty.nix
     ./foot.nix
