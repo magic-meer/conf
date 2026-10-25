@@ -62,7 +62,7 @@
        (pkgs.texliveSmall.withPackages (ps: with ps; [
          geometry graphics float fancyhdr setspace hyperref listings xcolor
          titlesec booktabs lm tools multirow minted latexmk cm-super
-         bidi zref amiri
+         bidi zref amiri enumitem
        ]))
     ];
   }
