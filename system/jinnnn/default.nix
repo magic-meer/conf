@@ -12,6 +12,7 @@
     ./networking.nix
     ./packages.nix
     ./users.nix
+    ./virtualisation.nix
     # ./windscribe.nix
     ./openssh.nix
     ./syncthing.nix

@@ -74,7 +74,12 @@
             winblend = 30;
           };
         };
-        # Search results, counts and errors land here: bottom-right, above lualine
+        # Search results, counts and errors land here: bottom-right, above lualine.
+        # Without a timeout noice popups never auto-close (nvim-notify's 5s timer
+        # doesn't apply here), so any error/warn that lands here stayed on screen
+        # forever until the next message happened to replace it.
+        # The timer re-arms on every show(), so new messages keep it alive and it
+        # hides 5s after the last one.
         bottom_right = {
           backend = "popup";
           relative = "editor";
@@ -86,6 +91,7 @@
             width = "auto";
             height = "auto";
           };
+          timeout = 5000;
           border = "rounded";
           win_options = {
             winhighlight = "NormalFloat:NormalFloat,FloatBorder:FloatBorder";

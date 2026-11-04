@@ -11,6 +11,7 @@
     extraGroups = [
       "wheel"
       "kvm"
+      "libvirtd"
       "networkmanager"
       "docker"
     ];
