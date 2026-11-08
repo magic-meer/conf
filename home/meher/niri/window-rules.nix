@@ -19,12 +19,12 @@ let
     settings = null;
   };
 
-  blur = {
-    passes = 4;
-    offset = 6;
-    noise = 0;
-    saturation = 1;
-  };
+  # blur = {
+  #   passes = 4;
+  #   offset = 6;
+  #   noise = 0;
+  #   saturation = 1;
+  # };
 
   background-effect = children: kdl.node "background-effect" [ ] children;
   blur-behind = background-effect [
