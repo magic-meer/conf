@@ -2,6 +2,12 @@
   ...
 }: {
   programs.niri.settings = {
+    outputs = {
+      "eDP-1" = {
+        scale = 0.9;
+      };
+    };
+
     layout = {
       gaps = 4;
 
