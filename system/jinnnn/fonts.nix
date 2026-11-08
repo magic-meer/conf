@@ -1,6 +1,6 @@
 
 
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 let
   # ------------------------------------------------------------
@@ -96,23 +96,24 @@ in
 
       # Generic font families used by graphical applications.
       defaultFonts = {
-        sansSerif = [
+        sansSerif = lib.mkForce [
           "SF Pro Display"
+          "Noto Nastaliq Urdu"
           "Noto Sans"
-          "Noto Nastaliq Urdu"
         ];
 
-        serif = [
+        serif = lib.mkForce[
+          "Noto Nastaliq Urdu"
           "Noto Serif"
-          "Noto Nastaliq Urdu"
         ];
 
-        monospace = [
+        monospace = lib.mkForce [
           "NeoSpleen Nerd Font"
+          "JetBrainsMono Nerd Font"
           "Noto Sans Mono"
         ];
 
-        emoji = [
+        emoji = lib.mkForce [
           "Apple Color Emoji"
           "Noto Color Emoji"
         ];

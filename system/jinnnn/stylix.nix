@@ -11,11 +11,11 @@
          qt.enable = false;
          nixvim.enable = false;
       };
-fonts = {
-           monospace = {
-              package = pkgs.spleen;
-              name = "Spleen 16x32";
-           };
-        };
+# fonts = {
+#            monospace = {
+#               package = pkgs.spleen;
+#               name = "Spleen 16x32";
+#            };
+#         };
     };
  }
