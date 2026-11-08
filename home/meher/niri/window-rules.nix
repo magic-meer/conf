@@ -19,12 +19,12 @@ let
     settings = null;
   };
 
-  # blur = {
-  #   passes = 4;
-  #   offset = 6;
-  #   noise = 0;
-  #   saturation = 1;
-  # };
+  blur = {
+    passes = 3; # this is how many times blur applied e.g 7 is tooo much
+    offset = 6;
+    noise = 0; # this is noice, i dont like this so keep 0
+    saturation = 1; # this is just color saturation, 1 is fine
+  };
 
   background-effect = children: kdl.node "background-effect" [ ] children;
   blur-behind = background-effect [
@@ -34,7 +34,7 @@ let
 
   # rounded window corners; clip-to-geometry applies the radius to the
   # actual window surface instead of just the decorations
-  corners = kdl.leaf "geometry-corner-radius" 12.0;
+  corners = kdl.leaf "geometry-corner-radius" 10.0;
 
   rules = [
     (kdl.node "window-rule" [ ] [
