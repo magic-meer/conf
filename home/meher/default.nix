@@ -4,7 +4,7 @@ imports = [
     inputs.agenix.homeManagerModules.default
     inputs.zen-browser.homeModules.beta
 
-    ./android.nix
+    # ./android.nix
     ./kotlin.nix
     ./packages.nix
     ./fish.nix
@@ -18,6 +18,8 @@ imports = [
     ./fuzzel.nix
     # ./gtk.nix
     ./ai-agents
+    # inputs.zapfast.homeManagerModules.default
+    # ./zapfast
     ./swaylock.nix
     ./waybar
     ./swaync

@@ -13,6 +13,7 @@ sudo nixos-rebuild switch --flake ~/nixconfig#jinnnn
 - Never use command like "nix profile" etc that add something to the system imperatively.
 - Never use `git reset --hard` — it destroys uncommitted working tree changes. Use `git reset --soft` or commit first.
 - Use websearch to learn how to do things; never run slow `nix eval`/`nix build` commands just to research. Reserve Nix builds for a final verification only.
+- `sauces/` contains proprietary fonts and is gitignored. It MUST be force-added to the git index (`git add -f sauces`) so flake rebuilds can see it, but NEVER commit this folder.
 
 ## Structure
 

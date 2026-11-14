@@ -10,6 +10,10 @@
   networking.networkmanager.enable = true;
   # networking.networkmanager.wifi.backend = "iwd"; # chaning to iwd causes serveral issue including low bandwidth and renadom disconnects on wifi
 
+   services.tailscale = {
+      enable = true;
+   };
+
   # OpenCode web server, accessible from LAN devices
   networking.firewall.allowedTCPPorts = [ config.services.opencode.port ];
 

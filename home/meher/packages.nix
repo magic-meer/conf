@@ -33,11 +33,14 @@
       pkgs.keepassxc
       pkgs.btop
       pkgs.obs-studio
+      pkgs.zapfast  
 
       #Developers thigss
       pkgs.python3 pkgs.jdk25 pkgs.kotlin
       pkgs.stdenv.cc.cc.lib # libstdc++.so.6 for numpy in python venvs
-      pkgs.direnv pkgs.android-tools pkgs.kotlin-language-server
+      pkgs.direnv 
+      pkgs.android-tools 
+      pkgs.kotlin-language-server
       pkgs.ruff
       pkgs.uv
       pkgs.androidStudioPackages.dev
@@ -50,8 +53,10 @@
 
 #Ai agnets
        # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli
-       pkgs.antigravity-fhs
-       pkgs.kiro-fhs
+       pkgs.antigravity-ide-fhs  # fails to download source on slow connection
+       # pkgs.kiro-fhs
+       #        pkgs.deepseek-harness
+       pkgs.opencode
 
        # Minimal LaTeX: template packages + tables (tools: array/tabularx/longtable, multirow)
        # + code (listings/minted) + latexmk. graphicx/fontenc/indentfirst come from scheme-small.

@@ -87,7 +87,7 @@ let
   sdkHome = "$HOME/.local/share/android-sdk";
 in {
   home.packages = [
-    cmdlineTools23
+    # cmdlineTools23  # downloads from Google — fails on slow connection
     # adb / fastboot on PATH, for `./kotlin run -d <device-id>`
     androidComposition.platform-tools
   ];
@@ -115,8 +115,8 @@ in {
     # lock/flag files in here while installing. Contents are symlinks.
     rm -rf "$farm/cmdline-tools"
     mkdir -p "$farm/cmdline-tools"
-    ln -sfn "${cmdlineTools23}/23.0" "$farm/cmdline-tools/23.0"
-    ln -sfn 23.0 "$farm/cmdline-tools/latest"
+    # ln -sfn "${cmdlineTools23}/23.0" "$farm/cmdline-tools/23.0"
+    # ln -sfn 23.0 "$farm/cmdline-tools/latest"
 
     # licenses must be writable, so copy instead of symlinking
     mkdir -p "$farm/licenses"

@@ -37,7 +37,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    opencode.url = "github:GutMutCode/opencode-nix";
+    # opencode.url = "github:Hy4ri/opencode-flake";
+    # opencode.inputs.nixpkgs.follows = "nixpkgs";
+    #
+    # zapfast.url = "github:crmne/zapfast";
+    # zapfast.inputs.nixpkgs.follows = "nixpkgs";
 
     # antigravity-nix = {
     #   url = "github:jacopone/antigravity-nix";
@@ -47,10 +51,9 @@
     agenix = {
       url = "github:ryantm/agenix";
       inputs.nixpkgs.follows = "nixpkgs";
-      inputs.darwin.follows = "";
    };
 
-   nix-cursors.url = "github:LilleAila/nix-cursors";
+    nix-cursors.url = "github:LilleAila/nix-cursors";
 
     superpowers = { url = "github:obra/superpowers"; flake = false; };
      ponytail = { url = "github:DietrichGebert/ponytail"; flake = false; };
@@ -63,20 +66,18 @@
 
 
   outputs = {
-       self,
-       nixpkgs,
-       home-manager,
-       nixvim,
-       agenix,
-       zen-browser,
-       firefox-addons,
-       niri,
-        opencode,
-        # antigravity-nix,
-       stylix,
-       nix-cursors,
-    ...
-  }@inputs:
+     self,
+     nixpkgs,
+     home-manager,
+     nixvim,
+      agenix,
+      zen-browser,
+      firefox-addons,
+      niri,
+      stylix,
+      nix-cursors,
+  ...
+}@inputs:
     let
       system = "x86_64-linux";
       systemName = "jinnnn";
@@ -89,7 +90,7 @@
           inherit inputs userName systemName;
         };
 
-        # nixpkgs.overlays = [ opencode.overlays.default ];
+        # nixpkgs.overlays = [ inputs.opencode.overlays.default ];
 
         modules = [
           ./system/${systemName}/default.nix

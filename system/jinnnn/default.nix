@@ -32,6 +32,8 @@
 
     system.stateVersion = "26.05"; ## leave this alone
 
+    services.gvfs.enable = true;
+
     #secrets
     age = {
       identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];

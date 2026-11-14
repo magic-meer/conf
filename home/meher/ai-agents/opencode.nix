@@ -27,7 +27,7 @@ in {
   };
 
   programs.opencode = {
-    enable = true;
+    enable = false;
     enableMcpIntegration = true;
 
     # Wrap opencode CLI so it inherits agenix secrets without globalizing them to your shell

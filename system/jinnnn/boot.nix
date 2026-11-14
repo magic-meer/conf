@@ -23,7 +23,7 @@ in {
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  boot.initrd.systemd.enable = true;
+  # boot.initrd.systemd.enable = true; #this options no longer exists
   # Load amdgpu in the initrd so Plymouth renders via the real GPU from the
   # start. Otherwise the late amdgpu takeover wipes the splash (black screen)
   # and resets the console font.
