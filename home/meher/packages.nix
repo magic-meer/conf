@@ -38,8 +38,9 @@
       #Developers thigss
       pkgs.python3 pkgs.jdk25 pkgs.kotlin
       pkgs.stdenv.cc.cc.lib # libstdc++.so.6 for numpy in python venvs
-      pkgs.direnv 
-      pkgs.android-tools 
+      pkgs.direnv
+      pkgs.bun # LifeOS install tooling runs on bun (TypeScript)
+      pkgs.android-tools
       pkgs.kotlin-language-server
       pkgs.ruff
       pkgs.uv
@@ -53,7 +54,8 @@
 
 #Ai agnets
        # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli
-       pkgs.antigravity-ide-fhs  # fails to download source on slow connection
+       # pkgs.antigravity-ide-fhs  # fails to download source on slow connection
+       pkgs.antigravity-cli
        # pkgs.kiro-fhs
        #        pkgs.deepseek-harness
        pkgs.opencode

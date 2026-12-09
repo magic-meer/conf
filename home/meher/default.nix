@@ -9,7 +9,7 @@ imports = [
     ./packages.nix
     ./fish.nix
     ./zed.nix
-      ./git.nix
+    ./git.nix
     ./zen-browser
     ./shell.nix
     ./nixvim
@@ -19,7 +19,7 @@ imports = [
     # ./gtk.nix
     ./ai-agents
     # inputs.zapfast.homeManagerModules.default
-    # ./zapfast
+    ./zapfast.nix
     ./swaylock.nix
     ./waybar
     ./swaync

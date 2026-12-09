@@ -27,6 +27,7 @@
      psmisc
        nautilus
        inputs.agenix.packages.${pkgs.system}.default
+       inputs.herdr.packages.${pkgs.system}.herdr
    ];
 
    programs.fish.enable = true;
