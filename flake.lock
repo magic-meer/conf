@@ -294,6 +294,23 @@
         "type": "github"
       }
     },
+    "lifeos": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793138497,
+        "narHash": "sha256-Mj/L83C59ife7av0P0RFogfdNHwxic11dPtTnWUmO+o=",
+        "owner": "danielmiessler",
+        "repo": "LifeOS",
+        "rev": "fb9aef4640a73feae4c2e6483b26f58491ce2665",
+        "type": "github"
+      },
+      "original": {
+        "owner": "danielmiessler",
+        "ref": "v8.761.0",
+        "repo": "LifeOS",
+        "type": "github"
+      }
+    },
     "linkedin-agent": {
       "flake": false,
       "locked": {
@@ -565,6 +582,7 @@
         "herdr": "herdr",
         "home-manager": "home-manager",
         "impeccable": "impeccable",
+        "lifeos": "lifeos",
         "linkedin-agent": "linkedin-agent",
         "niri": "niri",
         "nix-cursors": "nix-cursors",

@@ -67,6 +67,7 @@
      qpdf-pdf-ops = { url = "github:idinging/qpdf-pdf-ops"; flake = false; };
      emil-skills = { url = "github:emilkowalski/skills"; flake = false; };
      taste-skill = { url = "github:Leonxlnx/taste-skill"; flake = false; };
+     lifeos = { url = "github:danielmiessler/LifeOS/v8.761.0"; flake = false; };
    };
 
 

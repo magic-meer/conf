@@ -20,7 +20,7 @@ let
   };
 
   blur = {
-    passes = 3; # this is how many times blur applied e.g 7 is tooo much
+    passes = 0; # this is how many times blur applied e.g 7 is tooo much
     offset = 6;
     noise = 0; # this is noice, i dont like this so keep 0
     saturation = 1; # this is just color saturation, 1 is fine
