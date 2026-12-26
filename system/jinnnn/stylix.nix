@@ -2,7 +2,10 @@
    stylix = {
       enable = true;
       polarity = "dark";
-      base16Scheme = "${pkgs.base16-schemes}/share/themes/tokyo-night-dark.yaml";
+      # Palette is derived from the video wallpaper (a frame of
+      # ~/wallpapers/dynamic/crimson-blind-faith.1920x1080.mp4) so the theme
+      # matches what is on screen.
+      image = ../../home/meher/assets/crimson-blind-faith.png;
       targets = {
          gtk.enable = true;
          # Off: the QML shell paints everything from its own Settings.qml

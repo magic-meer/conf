@@ -4,16 +4,17 @@
    ... 
 }: {
    home.packages = [
-      pkgs.openrgb
-      pkgs.snapshot
-      pkgs.iwgtk
-      pkgs.fuzzel
-      pkgs.waybar
-      pkgs.superfile
-      pkgs.swaylock
+      pkgs.nh
+      # pkgs.openrgb
+      # pkgs.snapshot
+      # pkgs.iwgtk
+      # pkgs.fuzzel
+      # pkgs.waybar
+      # pkgs.superfile
+      # pkgs.swaylock
       pkgs.overskride
       pkgs.zed-editor
-      pkgs.awww
+      pkgs.mpvpaper
       pkgs.swaynotificationcenter
       pkgs.brightnessctl
       pkgs.power-profiles-daemon
@@ -44,10 +45,10 @@
       pkgs.kotlin-language-server
       pkgs.ruff
       pkgs.uv
-      pkgs.androidStudioPackages.dev
+      # pkgs.androidStudioPackages.dev
 
       #Audio and Video Players/Provider/Deps
-      pkgs.cliamp pkgs.yt-dlp pkgs.mpv
+      # pkgs.cliamp pkgs.yt-dlp pkgs.mpv
 
       #Terminal Apps
       pkgs.peaclock pkgs.cava pkgs.cmatrix pkgs.pipes
@@ -55,10 +56,11 @@
 #Ai agnets
        # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli
        # pkgs.antigravity-ide-fhs  # fails to download source on slow connection
-       pkgs.antigravity-cli
+       # pkgs.antigravity-cli
        # pkgs.kiro-fhs
        #        pkgs.deepseek-harness
-       pkgs.opencode
+       # pkgs.opencode
+       pkgs.obscura
 
        # Minimal LaTeX: template packages + tables (tools: array/tabularx/longtable, multirow)
        # + code (listings/minted) + latexmk. graphicx/fontenc/indentfirst come from scheme-small.

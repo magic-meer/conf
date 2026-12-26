@@ -1,4 +1,4 @@
-{ inputs, pkgs, ... }: {
+{ config, inputs, pkgs, ... }: {
 imports = [
     inputs.nixvim.homeModules.nixvim  # Temporarily disabled due to keymaps format issue
     inputs.agenix.homeManagerModules.default
@@ -45,7 +45,7 @@ imports = [
   };
 
   age = {
-    identityPaths = [ "~/.ssh/id_ed25519" ];
+    identityPaths = [ "${config.home.homeDirectory}/.ssh/id_ed25519" ];
   };
 
   home = {

@@ -8,7 +8,6 @@
     # The shell's own colours come from Settings.qml.
     # quickshell removed from auto-start — run it standalone to avoid conflicts
     { argv = ["swaync"]; }
-    { argv = ["awww-daemon"]; }
-    { argv = ["bash" "-c" "for i in $(seq 10); do awww img ../assets/wallpaper.jpg 2>/dev/null && break; sleep 0.5; done"]; }
+    { argv = ["mpvpaper" "-o" "no-audio loop hwdec=auto" "ALL" "/home/meher/wallpapers/dynamic/crimson-blind-faith.1920x1080.mp4"]; }
   ];
 }

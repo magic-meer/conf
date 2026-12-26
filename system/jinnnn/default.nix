@@ -1,4 +1,4 @@
-{lib, pkgs, ...}: let
+{ config, lib, pkgs, ... }: let
    opencode-port = 4096;
  in {
    imports = [
@@ -17,6 +17,7 @@
     ./openssh.nix
     ./syncthing.nix
     ./stylix.nix
+    # ./audioshare.nix
   ];
 
   options.services.opencode.port = lib.mkOption {
@@ -45,23 +46,23 @@
           group = "users";
           mode = "0400";
         };
-        opencode-server-pass = {
-          file = ../../secrets/opencode-server-pass.age;
+        github-mcp-token = {
+          file = ../../secrets/github-mcp-token.age;
           owner = "meher";
           group = "users";
           mode = "0400";
         };
-        hermes-env = {
-          file = ../../secrets/hermes-env.age;
+        kaggle-mcp-token = {
+          file = ../../secrets/kaggle-mcp-token.age;
           owner = "meher";
           group = "users";
           mode = "0400";
         };
-        hermes-dashboard-token = {
-          file = ../../secrets/hermes-dashboard-token.age;
-          owner = "meher";
+        nix-access-tokens = {
+          file = ../../secrets/nix-access-tokens.age;
+          owner = "root";
           group = "users";
-          mode = "0400";
+          mode = "0440";
         };
       };
     };
@@ -74,6 +75,11 @@
       "nix-command"
       "flakes"
     ];
+
+    # Include agenix-managed GitHub token for both root (daemon) and user Nix commands
+    nix.extraOptions = ''
+      !include ${config.age.secrets.nix-access-tokens.path}
+    '';
 
     # Auto-cleanup old generations after 15 days
     nix.gc = {

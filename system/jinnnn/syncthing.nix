@@ -13,16 +13,16 @@
       gui.user = "meher";
    devices = {
       "balail" = { id = "LIZW3OF-4M55GVF-NUVOQYR-5PDBWAJ-FABKLVS-SNYUQH7-QENZ53C-N6X6KAZ"; };
-      "mever" = { id = "HWYLI5O-KNDZOGL-N666SG2-QZBRVBK-ZPTCAAO-5LUBUR2-ANXN7H6-PO33AAM"; };
+      "hackie" = { id = "OFG2CMR-4UYZCED-BCN54TX-LRANQPV-EDBXJPS-ASJOX3R-6LVJGVQ-NISWKAT"; };
       };
    folders = {
    "things" = {
       path = "/home/meher/things";
-      devices = [ "balail" "mever" ];
+      devices = [ "balail" "hackie" ];
       };
    "documents" = {
       path = "/home/meher/documents";
-      devices = [ "balail" "mever" ];
+      devices = [ "balail" "hackie" ];
    };
    };
    };

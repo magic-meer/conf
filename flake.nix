@@ -4,6 +4,9 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
+    # Separate unstable input for fast-moving apps (update independently via `nix flake update nixpkgs-bleeding`)
+    nixpkgs-bleeding.url = "github:NixOS/nixpkgs/nixos-unstable";
+
     # Stable fallback
     nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
 
@@ -55,10 +58,10 @@
 
     nix-cursors.url = "github:LilleAila/nix-cursors";
 
-    herdr = {
-      url = "github:herdrdev/herdr-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # herdr = {
+    #   url = "github:herdrdev/herdr-nix";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     superpowers = { url = "github:obra/superpowers"; flake = false; };
      ponytail = { url = "github:DietrichGebert/ponytail"; flake = false; };
@@ -74,6 +77,7 @@
   outputs = {
      self,
      nixpkgs,
+     nixpkgs-bleeding,
      home-manager,
      nixvim,
       agenix,
@@ -82,7 +86,7 @@
       niri,
       stylix,
       nix-cursors,
-      herdr,
+      # herdr,
   ...
 }@inputs:
     let
@@ -97,9 +101,24 @@
           inherit inputs userName systemName;
         };
 
-        # nixpkgs.overlays = [ inputs.opencode.overlays.default ];
-
         modules = [
+          {
+            nixpkgs.overlays = [
+              (final: prev:
+                let
+                  bleeding = import inputs.nixpkgs-bleeding {
+                    inherit (prev.stdenv.hostPlatform) system;
+                    config.allowUnfree = true;
+                  };
+                in {
+                  inherit (bleeding)
+                    opencode
+                    antigravity-cli
+                    zapfast;
+                }
+              )
+            ];
+          }
           ./system/${systemName}/default.nix
           home-manager.nixosModules.home-manager
           agenix.nixosModules.default

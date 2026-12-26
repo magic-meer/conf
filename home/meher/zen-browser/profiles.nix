@@ -21,15 +21,15 @@ let
         install -m444 ${src} "$out/share/mozilla/extensions/$guid/${addonId}.xpi"
       '';
 
-  waWebPlus = mkXpiAddon {
-    pname = "wa-web-plus";
-    version = "1.7.2";
-    addonId = "{310f7d3e-ccd2-4f32-af1f-27a3f161eea7}";
-    src = pkgs.fetchurl {
-      url = "https://addons.mozilla.org/firefox/downloads/file/5001186/wa_web_plus_free-1.7.2.xpi";
-      hash = "sha256-AosiLvpdwV9zMnw43MOA3VYXKnu3TV54tRMWIppRHkw=";
-    };
-  };
+  # waWebPlus = mkXpiAddon {
+  #   pname = "wa-web-plus";
+  #   version = "1.7.2";
+  #   addonId = "{310f7d3e-ccd2-4f32-af1f-27a3f161eea7}";
+  #   src = pkgs.fetchurl {
+  #     url = "https://addons.mozilla.org/firefox/downloads/file/5001186/wa_web_plus_free-1.7.2.xpi";
+  #     hash = "sha256-AosiLvpdwV9zMnw43MOA3VYXKnu3TV54tRMWIppRHkw=";
+  #   };
+  # };
 in
 {
   programs.zen-browser.profiles.default = {
@@ -39,7 +39,7 @@ in
     # WA Web Plus is dropped into the profile rather than installed by policy,
     # so without this it lands disabled and has to be toggled on by hand.
     settings."extensions.autoDisableScopes" = 0;
-    extensions.packages = [ waWebPlus ];
+    # extensions.packages = [ waWebPlus ];
     search = {
       force = true;
       engines = {
