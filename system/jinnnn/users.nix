@@ -13,7 +13,6 @@
       "kvm"
       "libvirtd"
       "networkmanager"
-      "docker"
     ];
     shell = pkgs.fish; ##reserarch if this sets fish as login shell, setting fish as login shell is dangerous!!
     # subUidRanges = [
