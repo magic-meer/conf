@@ -63,6 +63,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+      twindesk.url = "github:InukaAsith/TwinDesk";
+
     superpowers = { url = "github:obra/superpowers"; flake = false; };
      ponytail = { url = "github:DietrichGebert/ponytail"; flake = false; };
      impeccable = { url = "github:pbakaus/impeccable"; flake = false; };
@@ -87,6 +89,7 @@
       stylix,
       nix-cursors,
       herdr,
+      twindesk,
   ...
 }@inputs:
     let
@@ -123,6 +126,7 @@
           home-manager.nixosModules.home-manager
           agenix.nixosModules.default
                stylix.nixosModules.stylix
+               twindesk.nixosModules.default
 
           {
             home-manager = {

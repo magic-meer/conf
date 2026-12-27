@@ -17,6 +17,7 @@
     ./openssh.nix
     ./syncthing.nix
     ./stylix.nix
+      ./twindesk.nix
     # ./audioshare.nix
   ];
 
