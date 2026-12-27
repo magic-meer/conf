@@ -20,7 +20,6 @@ imports = [
     # inputs.zapfast.homeManagerModules.default
     ./zapfast.nix
     ./swaync
-    ./tlauncher
     # ./quickshell  # standalone project now — symlink ~/.config/quickshell/shell is managed manually
     ./stylix.nix
     ./ghostty.nix

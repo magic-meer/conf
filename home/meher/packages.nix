@@ -18,7 +18,6 @@
       pkgs.unzip
       pkgs.kdePackages.okular
       pkgs.kdePackages.calligra
-      pkgs.steam-run
       pkgs.quickshell
       pkgs.gimp
       pkgs.ripgrep
