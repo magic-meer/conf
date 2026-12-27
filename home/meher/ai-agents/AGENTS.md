@@ -2,22 +2,14 @@
 
 This directory holds Nix configuration for AI agents on this system.
 
-## Rule
-
-Every change to `hermes.nix` must align with the official Hermes Agent
-Nix & NixOS setup documentation:
-
-https://hermes-agent.nousresearch.com/docs/getting-started/nix-setup/
-
-Before editing `hermes.nix`, fetch that page and validate any option names,
-module paths, and settings against it.
-
 ## Contents
 
-- `opencode.nix` — opencode configuration (programs.opencode)
-- `hermes.nix` — Hermes Agent configuration (services.hermes-agent / programs.hermes-agent)
+- `mcp.nix` — Shared MCP server definitions and per-agent config sync (Codex, Claude, Hermes), plus the OpenCode config file and pinned OpenCode plugins (`opencode-parser@2.0.1`, `context-mode@2.2.25`). Colab MCP is pinned to the v1.0.2 commit.
+- `plugins.nix` — Maps flake-less plugin/skill inputs into `.gemini`, `.opencode`, `.hermes`, and `.agents`
+- `default.nix` — Imports `mcp.nix` and `plugins.nix`
 
 ## Notes
 
 - Secrets live in the agenix `secrets/` directory (encrypted `.age` files).
-- Hermes CLI runs via `programs.hermes-agent`; the daemon via `services.hermes-agent`.
+- Hermes Agent is not installed by this repo (the old `hermes.nix` module was removed), but MCP/plugin sync still writes to `~/.hermes` if it exists.
+- Do not add OpenCode integration back into nixvim; keep OpenCode CLI config in `mcp.nix`.

@@ -1,5 +1,7 @@
 # Cliamp — YouTube Music Authentication / Configuration Issue
 
+> **Historical note:** `home/meher/cliamp.nix` was removed from this repo; Cliamp is no longer configured here.
+
 **Date documented:** 2026-09-05  
 **System:** NixOS, Home Manager, flakes  
 **User:** meher  

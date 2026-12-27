@@ -8,26 +8,26 @@ sudo nixos-rebuild switch --flake ~/nixconfig#jinnnn
 
 ## Rules
 
-- Never user "rm" command to delete files, user trash instead of if that not available rename them to have .deleted extenstion.
-- Never do "git restore" when there are uncommitted changes.
-- Never use command like "nix profile" etc that add something to the system imperatively.
+- Never use the "rm" command to delete files; use trash instead, or if that is not available rename them to have a `.deleted` extension.
+- Never do `git restore` when there are uncommitted changes.
+- Never use commands like `nix profile` that add something to the system imperatively.
 - Never use `git reset --hard` — it destroys uncommitted working tree changes. Use `git reset --soft` or commit first.
 - Use websearch to learn how to do things; never run slow `nix eval`/`nix build` commands just to research. Reserve Nix builds for a final verification only.
-- `sauces/` contains proprietary fonts and is gitignored. It MUST be force-added to the git index (`git add -f sauces`) so flake rebuilds can see it, but NEVER commit this folder.
+- `sauces/` is a legacy local folder (proprietary fonts) that is gitignored and no longer referenced. Do not force-add or commit it; fonts are provided by nixpkgs (`system/jinnnn/fonts.nix`).
+- Encrypted agenix secrets live in `secrets/*.age` and are tracked in git. The recipient rules live in `agenix-rules.nix` (and the `secrets/agenix-rules.nix` wrapper). Never commit private keys or plaintext secrets.
 
 ## Structure
 
-- `system/jinnnn/` — NixOS modules (boot, hardware, locale, networking, packages, users)
+- `flake.nix` — Single host `jinnnn` (`x86_64-linux`), user `meher`; all non-flake-less inputs follow `nixpkgs`
+- `system/jinnnn/` — NixOS modules (boot, fonts, hardware, locale, networking, packages, stylix, users, virtualisation)
 - `home/meher/` — home-manager modules (one file per app)
-- Complex apps (niri, nixvim) get their own subdirectory under `home/meher/`
+- Complex apps (niri, nixvim, zen-browser, ai-agents) get their own subdirectory under `home/meher/`
 - All user packages go in `home/meher/packages.nix` and nowhere else
 - `home/meher/keybinds/` is a central directory of symlinks to per-app keybind files
 
 ## Known issues
 
-- `home/meher/niri/statup.nix` is misnamed (typo); file on disk is `statup.nix` but `niri/default.nix` imports `./startup.nix` — this will fail at evaluation
-- `opencode` flake input is included but its overlay is commented out in `flake.nix`; opencode comes from nixpkgs (`home/meher/packages.nix`) and is configured via `programs.opencode` in `home/meher/opencode.nix` (web password via `age.secrets.opencode-server-pass`)
-- Still-empty placeholders: `niri/appearance.nix` (has focus-ring/border/shadow set to 0 width, overrides layout.nix)
+- None documented. `home/meher/niri/appearance.nix` intentionally sets focus-ring/border width to 0 with shadow enabled, overriding `layout.nix`.
 
 ## Conventions
 
@@ -35,3 +35,6 @@ sudo nixos-rebuild switch --flake ~/nixconfig#jinnnn
 - System `stateVersion` and home `stateVersion` both pinned to `"26.05"`
 - Single host (`jinnnn`, x86_64-linux), single user (`meher`)
 - Shell: fish (user default), aliases defined in `home/meher/shell.nix`
+- Stylix: Gruvbox dark hard base16 scheme; wallpaper `home/meher/assets/linus-torvalds.jpg` applied by `awww` in niri startup
+- Nixvim has no OpenCode integration; the OpenCode CLI and its MCP/plugin config live in `home/meher/ai-agents/mcp.nix`
+- Display: Niri with SwayNC; no Waybar/Fuzzel/Swaylock; file manager is Nautilus

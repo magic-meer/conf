@@ -1,5 +1,7 @@
 # Declarative Kotlin Multiplatform on NixOS (jinnnn)
 
+> **Historical note:** `home/meher/android.nix` was removed from this repo; Android tooling now comes from `pkgs.android-tools` in `home/meher/packages.nix` and the Kotlin environment in `home/meher/kotlin.nix`.
+
 How the Android SDK, JDK and aapt2 are provided to the Kotlin Toolchain (formerly
 Amper) so that `~/things/fyp/kmptest/TestProject` builds and runs without the
 toolchain downloading its own Java or Android SDK.

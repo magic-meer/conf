@@ -2,7 +2,7 @@ Your diagnosis is right, and here's precisely why the fallback-list approach fai
 
 What you actually need isn't a fallback reorder — it's a rule that fires based on what script the text run is, and overrides the family list for that run specifically, regardless of what else covers it. That's what fontconfig's lang test combined with <edit mode="prepend"> does. Pango (which drives font resolution for GTK and most fontconfig-aware toolkits) tags each run of text with a language during itemization and queries fontconfig with that tag — so you can intercept just the Arabic-script runs and force Nastaliq to the front without touching anything else.
 
-Add this wherever you already set your other fonts.* / stylix.fonts options:
+Implemented in `system/jinnnn/fonts.nix` (using nixpkgs `noto-fonts`, `noto-fonts-color-emoji`, and `spleen`). The rule shape is:
 
 nix
 fonts.packages = with pkgs; [
