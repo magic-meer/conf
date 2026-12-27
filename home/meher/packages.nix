@@ -35,8 +35,7 @@
       #Developers thigss
       pkgs.python3 pkgs.jdk25 pkgs.kotlin
       pkgs.stdenv.cc.cc.lib # libstdc++.so.6 for numpy in python venvs
-      pkgs.direnv
-      pkgs.bun # LifeOS install tooling runs on bun (TypeScript)
+      pkgs.bun # Runs the Kaggle MCP bridge script in ai-agents/mcp.nix
       pkgs.android-tools
       pkgs.kotlin-language-server
       pkgs.ruff
