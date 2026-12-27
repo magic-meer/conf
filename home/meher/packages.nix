@@ -35,6 +35,7 @@
       pkgs.btop
       pkgs.obs-studio
       pkgs.zapfast  
+      pkgs.syncthingtray
 
       #Developers thigss
       pkgs.python3 pkgs.jdk25 pkgs.kotlin
