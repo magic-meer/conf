@@ -13,5 +13,6 @@ imports = [
    programs.nixvim = {
       enable = true;
       defaultEditor = true;
+      nixpkgs.source = inputs.nixpkgs;
    };
 }
