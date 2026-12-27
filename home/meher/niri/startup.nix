@@ -8,6 +8,8 @@
     # The shell's own colours come from Settings.qml.
     # quickshell removed from auto-start — run it standalone to avoid conflicts
     { argv = ["swaync"]; }
-    { argv = ["mpvpaper" "-o" "no-audio loop hwdec=auto" "ALL" "/home/meher/wallpapers/dynamic/crimson-blind-faith.1920x1080.mp4"]; }
+    { argv = ["awww-daemon"]; }
+    # awww img fails if the daemon socket is not ready yet.
+    { argv = ["sh" "-c" "until awww query >/dev/null 2>&1; do sleep 0.1; done; awww img --transition-type none ${../assets/linus-torvalds.jpg}"]; }
   ];
 }

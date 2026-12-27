@@ -10,7 +10,7 @@
       # pkgs.iwgtk
       pkgs.overskride
       pkgs.zed-editor
-      pkgs.mpvpaper
+      pkgs.awww
       pkgs.swaynotificationcenter
       pkgs.brightnessctl
       pkgs.power-profiles-daemon
