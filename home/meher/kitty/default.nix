@@ -9,7 +9,7 @@
       enableGitIntegration = true;
 
       # settings = {
-      #    font_family = "JetBrainsMono Nerd Font";
+      #    font_family = "Noto Sans Mono";
       #    font_size = 11;
       #    # foot's line-height 14pt at 11pt font ≈ 127%
       #    adjust_line_height = "127%";

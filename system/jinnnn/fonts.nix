@@ -2,42 +2,6 @@
 
 { pkgs, lib, ... }:
 
-let
-  # ------------------------------------------------------------
-  # Local font package
-  #
-  # Sources:
-  #   sauces/fonts/default/sf-pro-display
-  #   sauces/fonts/nerd/NeoSpleenNerdFont-TTF
-  #   sauces/fonts/emoji
-  #   sauces/fonts/urdu/Noto_Nastaliq_Urdu
-  #
-  # Only the variable Nastaliq font is installed globally.
-  # Static Nastaliq weights remain in the source directory.
-  # ------------------------------------------------------------
-
-  localFonts = pkgs.runCommand "local-fonts" {} ''
-    mkdir -p $out/share/fonts/truetype/local
-    mkdir -p $out/share/fonts/opentype/local
-
-    # SF Pro Display
-    cp ${../../sauces/fonts/default/sf-pro-display}/*.otf \
-      $out/share/fonts/opentype/local/
-
-    # NeoSpleen Nerd Font
-    cp ${../../sauces/fonts/nerd/NeoSpleenNerdFont-TTF}/*.ttf \
-      $out/share/fonts/truetype/local/
-
-    # Apple Color Emoji
-    cp ${../../sauces/fonts/emoji/AppleColorEmoji-Linux.ttf} \
-      $out/share/fonts/truetype/local/
-
-    # Noto Nastaliq Urdu - variable font only
-    cp ${../../sauces/fonts/urdu/Noto_Nastaliq_Urdu/NotoNastaliqUrdu-VariableFont_wght.ttf} \
-      $out/share/fonts/truetype/local/
-  '';
-
-in
 {
   # ------------------------------------------------------------
   # Linux virtual console (TTY)
@@ -78,12 +42,11 @@ in
     enableDefaultPackages = false;
 
     packages = with pkgs; [
-      localFonts
-
-      # General Unicode coverage and serif/mono fallbacks.
+      # General Unicode coverage and Nastaliq Urdu.
       noto-fonts
+      noto-fonts-color-emoji
 
-      # Required for the Linux TTY.
+      # Required for the Linux TTY and the terminal monospace font.
       spleen
     ];
 
@@ -97,24 +60,21 @@ in
       # Generic font families used by graphical applications.
       defaultFonts = {
         sansSerif = lib.mkForce [
-          "SF Pro Display"
-          "Noto Nastaliq Urdu"
           "Noto Sans"
+          "Noto Nastaliq Urdu"
         ];
 
-        serif = lib.mkForce[
-          "Noto Nastaliq Urdu"
+        serif = lib.mkForce [
           "Noto Serif"
+          "Noto Nastaliq Urdu"
         ];
 
         monospace = lib.mkForce [
-          "NeoSpleen Nerd Font"
-          "JetBrainsMono Nerd Font"
+          "Spleen 16x32"
           "Noto Sans Mono"
         ];
 
         emoji = lib.mkForce [
-          "Apple Color Emoji"
           "Noto Color Emoji"
         ];
       };

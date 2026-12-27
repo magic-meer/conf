@@ -21,35 +21,7 @@ in {
    };
 
    fonts.fontconfig.enable = false;
-   # fonts.fontconfig.defaultFonts = {
-   #   sansSerif = [
-   #     "SF Pro Display"
-   #     "Noto Nastaliq Urdu"
-   #     "Noto Sans"
-   #   ];
-   #
-   #   serif = [
-   #     "Noto Nastaliq Urdu"
-   #     "Noto Serif"
-   #   ];
-   #
-   #   monospace = [
-   #     "NeoSpleen Nerd Font"
-   #     "Noto Sans Mono"
-   #   ];
-   #
-   #   emoji = [
-   #     "Apple Color Emoji"
-   #     "Noto Color Emoji"
-   #   ];
-   # };
    stylix = {
-      # fonts = {
-      #   monospace = {
-      #     package = pkgs.spleen;
-      #     name = "Spleen 16x32";
-      #   };
-      # };
       targets = {
          nixvim.enable = false;
          gtk = {

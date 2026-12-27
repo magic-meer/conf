@@ -5,7 +5,7 @@
 
       settings = {
          main = {
-            font = lib.mkForce "Spleen 16x32:size=8, JetBrainsMono Nerd Font:size=8";
+            font = lib.mkForce "Spleen 16x32:size=8, Noto Sans Mono:size=8";
             dpi-aware = lib.mkForce "yes";
             pad = "10x5 center";
             resize-by-cells = "no";

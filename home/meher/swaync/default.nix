@@ -25,7 +25,7 @@
     ".config/swaync/style.css".text = ''
       * {
         all: unset;
-        font-family: "JetBrainsMono Nerd Font";
+        font-family: "Noto Sans Mono";
         font-size: 12px;
       }
 
