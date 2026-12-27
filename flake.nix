@@ -58,10 +58,10 @@
 
     nix-cursors.url = "github:LilleAila/nix-cursors";
 
-    # herdr = {
-    #   url = "github:herdrdev/herdr-nix";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
+    herdr = {
+      url = "github:herdrdev/herdr-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     superpowers = { url = "github:obra/superpowers"; flake = false; };
      ponytail = { url = "github:DietrichGebert/ponytail"; flake = false; };
@@ -86,7 +86,7 @@
       niri,
       stylix,
       nix-cursors,
-      # herdr,
+      herdr,
   ...
 }@inputs:
     let
