@@ -192,28 +192,6 @@
       allow-when-locked = true;
     };
 
-    # Media keys
-    "XF86AudioPlay" = {
-      action.spawn = ["playerctl" "play-pause"];
-      allow-when-locked = true;
-    };
-    "XF86AudioPause" = {
-      action.spawn = ["playerctl" "play-pause"];
-      allow-when-locked = true;
-    };
-    "XF86AudioStop" = {
-      action.spawn = ["playerctl" "stop"];
-      allow-when-locked = true;
-    };
-    "XF86AudioPrev" = {
-      action.spawn = ["playerctl" "previous"];
-      allow-when-locked = true;
-    };
-    "XF86AudioNext" = {
-      action.spawn = ["playerctl" "next"];
-      allow-when-locked = true;
-    };
-
     # Brightness keys
     "XF86MonBrightnessUp" = {
       action.spawn = ["brightnessctl" "--class=backlight" "set" "+10%"];
