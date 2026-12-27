@@ -50,12 +50,6 @@
           }
         ];
         lualine_x = [
-          # OpenCode agent server + status
-          {
-            __unkeyed-1.__raw = "function() return require('opencode').statusline() end";
-            separator.left = "";
-            separator.right = "";
-          }
           # File metadata in one bubble
           {
             __unkeyed-1 = "filetype";

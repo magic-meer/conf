@@ -1,6 +1,4 @@
-{ config, lib, pkgs, ... }: let
-   opencode-port = 4096;
- in {
+{ config, pkgs, ... }: {
    imports = [
     ./boot.nix
     ./fonts.nix
@@ -20,15 +18,7 @@
     # ./audioshare.nix
   ];
 
-  options.services.opencode.port = lib.mkOption {
-    type = lib.types.port;
-    default = opencode-port;
-    description = "OpenCode web server port";
-  };
-
   config = {
-    services.opencode.port = opencode-port;
-
     services.upower.enable = true;
 
     system.stateVersion = "26.05"; ## leave this alone

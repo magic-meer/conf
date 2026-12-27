@@ -44,30 +44,6 @@
     (nmap "<C-Space>" "<cmd>lua vim.lsp.buf.signature_help()<CR>" "LSP signature help")
     (imap "<C-Space>" "<cmd>lua vim.lsp.buf.signature_help()<CR>" "LSP signature help")
 
-    # === OpenCode (AI agent) — all under <leader>op ===
-    # Ask the agent, scoped to the current selection/range
-    (nmap "<leader>opa" "<cmd>lua require('opencode').ask('@this: ')<CR>" "OpenCode: ask (current scope)")
-    (vmap "<leader>opa" "<cmd>lua require('opencode').ask('@this: ')<CR>" "OpenCode: ask (selection)")
-    # Free-form new prompt. Deliberately NOT `<leader>op` alone: that would be a
-    # prefix of `<leader>opa`/`<leader>ops`/... and Neovim would wait `timeoutlen`
-    # then fire, blocking the longer binds. `<leader>op<CR>` is unambiguous.
-    (nmap "<leader>op<CR>" "<cmd>lua require('opencode').ask()<CR>" "OpenCode: ask (new)")
-    # Global picker: prompts / commands / servers
-    (nmap "<leader>ops" "<cmd>lua require('opencode').select()<CR>" "OpenCode: select prompt/command/server")
-    # Operator form (dot-repeatable): send a motion/range
-    (nmap "<leader>opp" "<cmd>lua require('opencode').operator('@this ')<CR>" "OpenCode: operator range")
-    # Session control
-    (nmap "<leader>opn" "<cmd>lua require('opencode').command('session.new')<CR>" "OpenCode: new session")
-    (nmap "<leader>opu" "<cmd>lua require('opencode').command('session.undo')<CR>" "OpenCode: undo")
-    (nmap "<leader>opr" "<cmd>lua require('opencode').command('session.redo')<CR>" "OpenCode: redo")
-    (nmap "<leader>opi" "<cmd>lua require('opencode').command('session.interrupt')<CR>" "OpenCode: interrupt")
-    (nmap "<leader>opc" "<cmd>lua require('opencode').command('session.compact')<CR>" "OpenCode: compact session")
-    (nmap "<leader>opl" "<cmd>lua require('opencode').command('session.last')<CR>" "OpenCode: jump to last message")
-    (nmap "<leader>opf" "<cmd>lua require('opencode').command('session.first')<CR>" "OpenCode: jump to first message")
-    # Scroll agent output
-    (nmap "<S-C-u>" "<cmd>lua require('opencode').command('session.half.page.up')<CR>" "OpenCode: scroll up")
-    (nmap "<S-C-d>" "<cmd>lua require('opencode').command('session.half.page.down')<CR>" "OpenCode: scroll down")
-
     # Telescope (<leader>t prefix)
     (nmap "<leader>tf" "<cmd>Telescope find_files<CR>" "Find files")
     (nmap "<leader>tg" "<cmd>Telescope live_grep<CR>" "Live grep")

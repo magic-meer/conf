@@ -28,7 +28,6 @@
          ./notify.nix
          ./nui.nix
          ./noice.nix
-         # ./opencode.nix
          ./snacks.nix
          ./dashboard.nix
          ./luasnip.nix

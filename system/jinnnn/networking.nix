@@ -1,4 +1,4 @@
-{systemName, config, ...}: {
+{systemName, ...}: {
   networking.hostName = systemName; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
@@ -13,9 +13,6 @@
    services.tailscale = {
       enable = true;
    };
-
-  # OpenCode web server, accessible from LAN devices
-  networking.firewall.allowedTCPPorts = [ config.services.opencode.port ];
 
   # Enable Bluetooth
   hardware.bluetooth = {

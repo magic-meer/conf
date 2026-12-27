@@ -25,12 +25,6 @@
          ];
          # Expand LSP-provided snippets with LuaSnip (the snippet engine).
          snippets.preset = "luasnip";
-         # Enable LSP completion inside opencode.nvim's Ask prompt (so @context
-         # placeholders and agent names autocomplete while typing a prompt).
-         sources.per_filetype.opencode_ask = [
-            "lsp"
-            "buffer"
-         ];
          keymap = {
             preset = "default";
             "<Tab>" = [
