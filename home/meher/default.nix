@@ -1,10 +1,9 @@
 { config, inputs, pkgs, ... }: {
 imports = [
-    inputs.nixvim.homeModules.nixvim  # Temporarily disabled due to keymaps format issue
+    inputs.nixvim.homeModules.nixvim
     inputs.agenix.homeManagerModules.default
     inputs.zen-browser.homeModules.beta
 
-    # ./android.nix
     ./kotlin.nix
     ./packages.nix
     ./fish.nix
@@ -14,19 +13,14 @@ imports = [
     ./shell.nix
     ./nixvim
     ./niri
-    # ./kitty
-    # ./gtk.nix
     ./ai-agents
-    # inputs.zapfast.homeManagerModules.default
     ./zapfast.nix
     ./swaync
-    # ./quickshell  # standalone project now — symlink ~/.config/quickshell/shell is managed manually
     ./stylix.nix
     ./ghostty.nix
     ./foot.nix
     ./starship.nix
     ./btop.nix
-      # ./cliamp.nix
   ];
 
   programs.keepassxc = {

@@ -10,12 +10,10 @@
     ./packages.nix
     ./users.nix
     ./virtualisation.nix
-    # ./windscribe.nix
     ./openssh.nix
     ./syncthing.nix
     ./stylix.nix
-      ./twindesk.nix
-    # ./audioshare.nix
+    ./twindesk.nix
   ];
 
   config = {

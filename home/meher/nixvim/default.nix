@@ -4,11 +4,8 @@
 }: {
    
 imports = [
-        # ./colorscheme.nix
         ./options.nix
         ./keybinds.nix
-        # ./commands.nix
-        # ./wildmenu.nix
         ./plugins
         ./lsp
       ];

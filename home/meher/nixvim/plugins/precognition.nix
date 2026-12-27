@@ -1,5 +1,0 @@
-{ ... }: {
-   plugins.precognition = {
-      enable = true;
-   };
-}

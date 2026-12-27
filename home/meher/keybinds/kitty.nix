@@ -1,1 +1,0 @@
-../kitty/keybinds.nix

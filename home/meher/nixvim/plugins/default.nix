@@ -6,9 +6,8 @@
          ./blink-cmp.nix
          ./blink-pairs.nix
          ./blink-ripgrep.nix
-         # ./bufferline.nix
          ./ccc.nix
-         ./neo-tree.nix  # ./chadtree.nix
+         ./neo-tree.nix
          ./transparent.nix
          ./fugit2.nix
          ./gitsigns.nix
@@ -24,7 +23,6 @@
          ./rainbow.nix
          ./lualine.nix
          ./neoscroll.nix
-         # ./nix.nix
          ./notify.nix
          ./nui.nix
          ./noice.nix
