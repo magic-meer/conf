@@ -48,7 +48,8 @@
       # pkgs.androidStudioPackages.dev
 
       #Audio and Video Players/Provider/Deps
-      # pkgs.cliamp pkgs.yt-dlp pkgs.mpv
+      # pkgs.cliamp pkgs.yt-dlp 
+      pkgs.mpv
 
       #Terminal Apps
       pkgs.peaclock pkgs.cava pkgs.cmatrix pkgs.pipes
@@ -56,10 +57,10 @@
 #Ai agnets
        # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli
        # pkgs.antigravity-ide-fhs  # fails to download source on slow connection
-       # pkgs.antigravity-cli
+       pkgs.antigravity-cli
        # pkgs.kiro-fhs
        #        pkgs.deepseek-harness
-       # pkgs.opencode
+       pkgs.opencode
        pkgs.obscura
 
        # Minimal LaTeX: template packages + tables (tools: array/tabularx/longtable, multirow)
