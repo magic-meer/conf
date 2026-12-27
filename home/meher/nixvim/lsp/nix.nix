@@ -11,23 +11,21 @@
     rootMarkers = [ "flake.nix" ".git" ];
 
     settings = {
-      nixd = {
-        nixpkgs = {
-          expr = "import <nixpkgs> { }";
+      nixpkgs = {
+        expr = "import (builtins.getFlake (toString ./.)).inputs.nixpkgs { }";
+      };
+
+      formatting = {
+        command = [ "${pkgs.nixfmt}/bin/nixfmt" ];
+      };
+
+      options = {
+        nixos = {
+          expr = "(builtins.getFlake (toString ./.)).nixosConfigurations.jinnnn.options";
         };
 
-        formatting = {
-          command = [ "nixfmt" ];
-        };
-
-        options = {
-          nixos = {
-            expr = ''(builtins.getFlake (toString ./.)).nixosConfigurations.<hostname>.options'';
-          };
-
-          home-manager = {
-            expr = ''(builtins.getFlake (toString ./.)).homeConfigurations."<username>@<hostname>".options'';
-          };
+        home-manager = {
+          expr = "(builtins.getFlake (toString ./.)).nixosConfigurations.jinnnn.options.home-manager.users.type.getSubOptions []";
         };
       };
     };
