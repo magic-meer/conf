@@ -8,10 +8,6 @@
       # pkgs.openrgb
       # pkgs.snapshot
       # pkgs.iwgtk
-      # pkgs.fuzzel
-      # pkgs.waybar
-      # pkgs.superfile
-      # pkgs.swaylock
       pkgs.overskride
       pkgs.zed-editor
       pkgs.mpvpaper

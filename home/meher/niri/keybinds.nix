@@ -8,13 +8,7 @@
     # Terminal / browser / file manager (from env vars, with defaults)
     "Mod+T".action.spawn-sh = "\${TERMINAL:-foot}";
     "Mod+B".action.spawn-sh = "\${BROWSER:-zen}";
-    "Mod+E".action.spawn-sh = "\${TERMINAL:-foot} -e \${FILE_MANAGER:-superfile}";
-
-    # Lock screen
-    "Mod+Shift+L" = {
-      action.spawn = "swaylock";
-      allow-when-locked = true;
-    };
+    "Mod+E".action.spawn-sh = "\${FILE_MANAGER:-nautilus}";
 
     # Overview
     "Mod+O" = {

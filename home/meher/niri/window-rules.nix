@@ -50,11 +50,6 @@ let
       (kdl.node "match" { layer = "overlay"; } [ ])
       blur-behind
     ])
-    # waybar sits on the "top" layer, so blur its cards explicitly
-    (kdl.node "layer-rule" [ ] [
-      (kdl.node "match" { namespace = "^waybar$"; } [ ])
-      blur-behind
-    ])
   ];
 in {
   programs.niri.package = pkgs.niri;

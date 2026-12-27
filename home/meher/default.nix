@@ -15,13 +15,10 @@ imports = [
     ./nixvim
     ./niri
     # ./kitty
-    ./fuzzel.nix
     # ./gtk.nix
     ./ai-agents
     # inputs.zapfast.homeManagerModules.default
     ./zapfast.nix
-    ./swaylock.nix
-    ./waybar
     ./swaync
     ./tlauncher
     # ./quickshell  # standalone project now — symlink ~/.config/quickshell/shell is managed manually
@@ -59,7 +56,7 @@ imports = [
     sessionVariables = {
       TERMINAL = "foot";
       BROWSER = "zen-beta";
-      FILE_MANAGER = "superfile";
+      FILE_MANAGER = "nautilus";
       DISPLAY = ":0";
       XDG_PICTURES_DIR = "$HOME/Pictures";
 
