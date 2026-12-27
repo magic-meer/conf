@@ -5,9 +5,6 @@
 }: {
    home.packages = [
       pkgs.nh
-      # pkgs.openrgb
-      # pkgs.snapshot
-      # pkgs.iwgtk
       pkgs.overskride
       pkgs.zed-editor
       pkgs.awww
@@ -18,7 +15,6 @@
       pkgs.unzip
       pkgs.kdePackages.okular
       pkgs.kdePackages.calligra
-      pkgs.quickshell
       pkgs.gimp
       pkgs.ripgrep
       pkgs.ghostty
@@ -40,21 +36,15 @@
       pkgs.kotlin-language-server
       pkgs.ruff
       pkgs.uv
-      # pkgs.androidStudioPackages.dev
 
       #Audio and Video Players/Provider/Deps
-      # pkgs.cliamp pkgs.yt-dlp 
       pkgs.mpv
 
       #Terminal Apps
       pkgs.peaclock pkgs.cava pkgs.cmatrix pkgs.pipes
 
-#Ai agnets
-       # inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli
-       # pkgs.antigravity-ide-fhs  # fails to download source on slow connection
+#AI agents
        pkgs.antigravity-cli
-       # pkgs.kiro-fhs
-       #        pkgs.deepseek-harness
        pkgs.opencode
        pkgs.obscura
 

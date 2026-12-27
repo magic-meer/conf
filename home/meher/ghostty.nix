@@ -8,7 +8,6 @@
    settings = {
       font-family = [ "Spleen 16x32" "Noto Sans Mono" ];
       background-opacity = 0;
-      # background-blur = true;
          scrollbar = "never";
          window-decoration = "none";
          window-padding-x = 10;

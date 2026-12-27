@@ -6,7 +6,6 @@
 
       settings = {
          PasswordAuthentication = false;
-         # PermitRootlogin = false;
          MaxAuthTries = 2;
       };
    };

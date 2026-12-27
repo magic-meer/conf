@@ -39,7 +39,6 @@ imports = [
   };
 
   home = {
-    # username = userName;
     username = "meher";
     homeDirectory = "/home/meher";
 
