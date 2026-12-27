@@ -261,9 +261,14 @@ in
         args = [ "mcp" "--stealth" ];
       };
       # Bridges a local agent to a Colab session open in the browser.
+      # Pinned to v1.0.2 (commit) so uvx cannot silently pull a newer ref.
       colab = {
         command = lib.getExe' pkgs.uv "uvx";
-        args = [ "git+https://github.com/googlecolab/colab-mcp" ];
+        args = [
+          "--from"
+          "git+https://github.com/googlecolab/colab-mcp@b85ab6ec5206e06fdd289ff4ff3f9c4ee767b422"
+          "colab-mcp"
+        ];
       };
     };
   };
@@ -283,7 +288,7 @@ in
         # deps into ~/.cache/opencode/packages/ on startup.
         # opencode-parser: parse any file (PDF, DOCX, XLSX, PPTX, images, …)
         # context-mode: keeps tool output out of the context window (local index)
-        plugins = [ "opencode-parser@2.0.1" "context-mode" ];
+        plugins = [ "opencode-parser@2.0.1" "context-mode@2.2.25" ];
         mcp = lib.mapAttrs (_: cfg:
           {
             type = "local";
