@@ -9,7 +9,7 @@ let
 in {
    home.pointerCursor = {
       enable = true;
-      package = inputs.nix-cursors.packages.${pkgs.system}.bibata-modern-cursor.override {
+      package = inputs.nix-cursors.packages.${pkgs.stdenv.hostPlatform.system}.bibata-modern-cursor.override {
          background_color = cursorColors.body;
          outline_color = cursorColors.outline;
          accent_color = cursorColors.accent;

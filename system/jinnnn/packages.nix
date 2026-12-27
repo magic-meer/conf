@@ -26,8 +26,8 @@
      file
      psmisc
        nautilus
-       inputs.agenix.packages.${pkgs.system}.default
-       inputs.herdr.packages.${pkgs.system}.herdr
+       inputs.agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
+       inputs.herdr.packages.${pkgs.stdenv.hostPlatform.system}.herdr
    ];
 
    programs.fish.enable = true;
